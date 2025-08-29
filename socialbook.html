@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<!--Define the character set used:-->
+	<meta name="description" content="social media site like facebook">
+	<!--Define a description of your web page:-->
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- meta name="viewport" content="width=device-width, initia-scale-0.1, this make the page compartible to all devices(responsive) -->
+	<meta name="keywords" content="HTML, CSS, XML, JavaScript">
+	<!--Define keywords for search engines:-->
+	<meta name="author" content="victor ekpo">
+	<!--Define the author of a page:-->		
+	<link rel="stylesheet"  href="socialbook.css">
+	<script src="https://kit.fontawesome.com/c4254e24a8.js" crossorigin="anonymous"></script>	
+	<!----tis code allow you to add icons to your html. get your code from fontawesome.com-->	
+	<title>SocialBook</title>
+
+</head>
+
+
+<body>
+	<nav>
+		<div class="nav-left"><!--for the left column-->
+			<img src="images/logo.png" class="logo">
+			<ul>
+				<li><img src="images/notification.png"></li>
+				<li><img src="images/inbox.png"></li>
+				<li><img src="images/video.png"></li>
+			</ul>			
+		</div>
+
+		<div class="nav-right"> <!---this is for the right column-->
+			<div class="search-box">
+				<img src="images/search.png">
+				<input type="text" placeholder="search">				
+			</div>
+		<div class="nav-user-icon online" onclick="settingsMenuToggle()">
+			<!----SettingsMenuToggle is a java script function------->
+			<img src="images/profile-pic.png">
+		</div>	
+		<p style="color: #fff;font-size: 12px;font-size: 12px;">Victor Ekpo</p>		
+		</div>
+
+
+		<!----------------settings menu------------------>
+
+		<div class="settings-menu" >
+			<div id="dark-btn" class="dark-btn-on">
+			 <span ></span>
+
+</div>
+
+
+
+<div class="settings-menu-inner" >
+
+			 <div class="user-profile">
+				<img src="images/profile-pic.png">
+			</div>
+			<p>Victor  Ekpo</p>
+			
+			<br><a href="#">See Your Profile</a>
+<hr>
+
+			 <div class="User-Profile">
+				<img src="images/feedback.png">			
+			<p>Give feedback
+			<br><a href="#">Help us to improve the new design</a></p>	
+<hr>
+
+
+
+<div class="setting-links">
+	<img src="images/setting.png" class="settings-icon">
+	<a href="#"> Settings & Privacy <img src="images/arrow.png" width="10px "></a>
+			</div>
+				
+
+<div class="setting-links">
+	<img src="images/help.png" class="settings-icon">
+	<a href="#"> Help & Support <img src="images/arrow.png" width="10px "></a>
+		</div>
+		
+
+<div class="setting-links">
+	<img src="images/display.png" class="settings-icon">
+	<a href="#"> Display & Accessibility <img src="images/arrow.png" width="10px "></a>
+</div>
+
+
+<div class="setting-links">
+	<img src="images/Logout.png" class="settings-icon">
+	<a href="#"> Logout <img src="images/arrow.png" width="10px "></a>
+	</div>
+</div>
+<div></div>
+	
+		
+		
+
+			
+
+
+		
+
+
+
+
+	</nav>
+
+	<div class="container">
+		<!----------left-side bar------------->
+		<div class="left-sidebar">
+			<div class="imp-links">
+				<a href="#"> <img src="images/news.png"> Latest News</a>
+				<a href="#"> <img src="images/friends.png"> Friends</a>
+				<a href="#"> <img src="images/group.png"> Group</a>
+				<a href="#"> <img src="images/marketplace.png"> Marketplace</a>
+				<a href="#"> <img src="images/watch.png"> Watch</a>
+				<a href="#"> See More</a> <!--.imp-links a:last-child--->
+
+				
+			</div>
+
+			
+		<div class="shortcut-links">
+			<p>Your Shortcuts</p>
+			<a href="#"> <img src="images/shortcut-1.png"> Web Developers</a>
+			<a href="#"> <img src="images/shortcut-2.png"> Web Design Course</a>
+			<a href="#"> <img src="images/shortcut-3.png"> Full Stack Development</a>
+			<a href="#"> <img src="images/shortcut-1.png"> Website Experts</a>	
+			
+		</div>
+	</div>
+
+				<!-----------main content------------->
+		
+		<div class="main-content">
+			<div class="story-gallary">
+				<div class="story STORY1">
+					<img src="images/upload.png">
+					<p>Post Story</p>
+				</div>
+
+				<div class="story STORY2">
+					<img src="images/member-1.png">
+					<p>Alison</p>
+				</div>
+				<div class="story STORY3">
+					<img src="images/member-2.png">
+					<p>Jackson</p>
+				</div>
+				<div class="story STORY4">
+					<img src="images/member-3.png">
+					<p>Samona</p>
+				</div>
+				<div class="story STORY5">
+					<img src="images/member-4.png">
+					<p>John Doe</p>
+				</div>
+			</div>
+			
+		
+		<div class="write-post-container">
+			<div class="user-profile">
+				<img src="images/profile-pic.png">
+			</div>
+			<p>Victor Ekpo
+				<br> <a href="#"><small>Public <img src="images/arrow2.png" style="width: 10px;
+	border-radius: 10%;
+	"></small></a></p>
+			<!--<small>Public
+				<i class="fas fa-caret-down"></i> </small>--this code add down arrow--->				
+			</div>
+
+		<div class="post-input-container">
+			<textarea rows="3" placeholder="what's on your mind, John?"></textarea>
+
+		<div class="add-post-links">
+			<a href="#"> <img src="images/live-video.png">Live Video</a>
+			<a href="#"> <img src="images/photo.png">Photo/Video</a>
+			<a href="#"> <img src="images/feeling.png">Feeling/Activity</a>
+		</div>
+		</div>
+		
+
+
+	 <div class="post-container">
+	 	<div class="Post-row">
+	 		<div class="user-profile">
+				<img src="images/profile-pic.png">
+			</div>
+			<p>Victor Ekpo <br>
+				<small>June 24 2021, 13:40pm</small></p>				
+				</div>
+				
+			<a href="#"><img src="images/more 2.png" style="width: 5px;
+	border-radius: 10%; position: absolute;left: 67%; bottom: -38%;transform: translateX(-50%);
+    padding: 15px;
+	"></a>
+		 		
+		 		</div>		 	
+		
+		 <p class="Post-Text">Subscribe<span> @ Easy Tutorials</span> Youtube Channel to Watch more videos on website develpoment and UI Designs.<a href="#">#Easy Tutorials</a>       <a href="#">#Youtube Channels</a></p>
+
+		 <img src="images/feed-image-1.png" class="Post-img">
+
+		 <div class="Post-row">
+		 	<div class="Activity-icons">
+		 		<div><img src="images/like-blue.png">120</div>
+
+		 		<div><img src="images/comments.png">45</div>
+
+		 		<div><img src="images/share.png">20</div>
+		 	</div>
+		 		<div class="Post-profile-icon">
+		 			<img src="images/profile-pic.png">
+		 			<img src="images/arrow2.png" style="width: 10px;
+	border-radius: 10%;
+	"></small>
+		 			
+		 		</div>
+		 </div>
+		
+
+
+		 <div class="post-container">
+	 	<div class="Post-row">
+	 		<div class="user-profile">
+				<img src="images/profile-pic.png">
+			</div>
+			<p>Victor Ekpo <br>
+				<small>April 17 2020, 08:10am</small></p>				
+				</div>
+				
+			<a href="#"><img src="images/more 2.png" style="width: 5px;
+	border-radius: 10%; position: absolute;left: 67%; bottom: -38%;transform: translateX(-50%);
+    padding: 15px;
+	"></a>
+		 		
+		 		</div>		 	
+		
+		 <p class="Post-Text">Like and share this video with friends,tag<span> @ Easy Tutorials</span>Facebook page on post . Ask your doubts in the comments<a href="#">#Easy Tutorials</a>       <a href="#">#Youtube Channels</a></p>
+
+		 <img src="images/feed-image-2.png" class="Post-img">
+
+		 <div class="Post-row">
+		 	<div class="Activity-icons">
+		 		<div><img src="images/like-blue.png">120</div>
+
+		 		<div><img src="images/comments.png">45</div>
+
+		 		<div><img src="images/share.png">20</div>
+		 	</div>
+		 		<div class="Post-profile-icon">
+		 			<img src="images/profile-pic.png">
+		 			<img src="images/arrow2.png" style="width: 10px;
+	border-radius: 10%;
+	"></small>
+		 			
+		 		</div>
+		 </div>
+		
+
+
+
+		 <div class="post-container">
+	 	<div class="Post-row">
+	 		<div class="user-profile">
+				<img src="images/profile-pic.png">
+			</div>
+			<p>Victor Ekpo <br>
+				<small>April 17 2020, 08:10am</small></p>				
+				</div>
+				
+			<a href="#"><img src="images/more 2.png" style="width: 5px;
+	border-radius: 10%; position: absolute;left: 67%; bottom: -38%;transform: translateX(-50%);
+    padding: 15px;
+	"></a>
+		 		
+		 		</div>		 	
+		
+		 <p class="Post-Text">Like and share this video with friends,tag<span> @ Easy Tutorials</span>Facebook page on post . Ask your doubts in the comments<a href="#">#Easy Tutorials</a>       <a href="#">#Youtube Channels</a></p>
+
+		 <img src="images/feed-image-3.png" class="Post-img">
+
+		 <div class="Post-row">
+		 	<div class="Activity-icons">
+		 		<div><img src="images/like-blue.png">120</div>
+
+		 		<div><img src="images/comments.png">45</div>
+
+		 		<div><img src="images/share.png">20</div>
+		 	</div>
+		 		<div class="Post-profile-icon">
+		 			<img src="images/profile-pic.png">
+		 			<img src="images/arrow2.png" style="width: 10px;
+	border-radius: 10%;
+	"></small>
+		 			
+		 		</div>
+		 </div>
+		
+
+
+
+
+
+		 <div class="post-container">
+	 	<div class="Post-row">
+	 		<div class="user-profile">
+				<img src="images/profile-pic.png">
+			</div>
+			<p>Victor Ekpo <br>
+				<small>April 17 2020, 08:10am</small></p>				
+				</div>
+				
+			<a href="#"><img src="images/more 2.png" style="width: 5px;
+	border-radius: 10%; position: absolute;left: 67%; bottom: -38%;transform: translateX(-50%);
+    padding: 15px;
+	"></a>
+		 		
+		 		</div>		 	
+		
+		 <p class="Post-Text">Like and share this video with friends,tag<span> @ Easy Tutorials</span>Facebook page on post . Ask your doubts in the comments<a href="#">#Easy Tutorials</a>       <a href="#">#Youtube Channels</a></p>
+
+		 <img src="images/feed-image-4.png" class="Post-img">
+
+		 <div class="Post-row">
+		 	<div class="Activity-icons">
+		 		<div><img src="images/like-blue.png">120</div>
+
+		 		<div><img src="images/comments.png">45</div>
+
+		 		<div><img src="images/share.png">20</div>
+		 	</div>
+		 		<div class="Post-profile-icon">
+		 			<img src="images/profile-pic.png">
+		 			<img src="images/arrow2.png" style="width: 10px;
+	border-radius: 10%;
+	"></small>
+		 			
+		 		</div>
+		 </div>
+		
+
+
+
+
+
+		 <div class="post-container">
+	 	<div class="Post-row">
+	 		<div class="user-profile">
+				<img src="images/profile-pic.png">
+			</div>
+			<p>Victor Ekpo <br>
+				<small>April 17 2020, 08:10am</small></p>				
+				</div>
+				
+			<a href="#"><img src="images/more 2.png" style="width: 5px;
+	border-radius: 10%; position: absolute;left: 67%; bottom: -38%;transform: translateX(-50%);
+    padding: 15px;
+	"></a>
+		 		
+		 		</div>		 	
+		
+		 <p class="Post-Text">Like and share this video with friends,tag<span> @ Easy Tutorials</span>Facebook page on post . Ask your doubts in the comments<a href="#">#Easy Tutorials</a>       <a href="#">#Youtube Channels</a></p>
+
+		 <img src="images/feed-image-5.png" class="Post-img">
+
+		 <div class="Post-row">
+		 	<div class="Activity-icons">
+		 		<div><img src="images/like-blue.png">120</div>
+
+		 		<div><img src="images/comments.png">45</div>
+
+		 		<div><img src="images/share.png">20</div>
+		 	</div>
+		 		<div class="Post-profile-icon">
+		 			<img src="images/profile-pic.png">
+		 			<img src="images/arrow2.png" style="width: 10px;
+	border-radius: 10%;
+	"></small>
+</div>
+</div>
+<br><br>		
+		
+
+		<button type="button"  class="Load-More-btn">Load More</button>
+		<!--this code add a button Load more--->
+
+
+		<div class="footer">
+<p>copyright 2024-socialbook</p>
+</div>
+
+</div>
+
+
+
+			
+	
+
+
+
+
+
+
+			<!-----------right-sidebar------------->
+		<div class="right-sidebar">
+		<div class="sidebar-title">
+		<h4>Events</h4>
+		<a href="#">See All</a>
+								
+		</div>
+							
+		<div class="event">
+		<div class="left-event">
+			<h3>18</h3>
+			<span>March</span>
+		</div>
+
+		<div class="right-event">
+			<h4>Social Media</h4>
+			<p><img src="images/location.png">
+			 Willson Tech Park</p>
+			<a href="#">More Info</a>
+		</div>
+	</div>
+
+
+		<div class="event">
+		<div class="left-event">
+			<h3>22</h3>
+			<span>June</span>
+		</div>
+
+		<div class="right-event">
+			<h4>Mobile Marketing</h4>
+			<p><img src="images/location.png">
+			 Willson Tech Park</p>
+			<a href="#">More Info</a>
+		</div>
+	</div>
+
+	<div class="sidebar-title">
+	<h4>Advertisement</h4>
+	<a href="#"> Close</a>
+</div>
+<img src="images/advertisement.png" class="sidebar-ads">
+<div class="sidebar-title">
+	<h4>Conversation</h4>
+	<a href="#"> Hide Chat</a>
+</div>
+
+<div class="online-list">
+	<div class="online">
+		<img src="images/member-1.png">
+	</div>
+	<p>Alison Mina</p>
+</div>
+<div class="online-list">
+	<div class="online">
+		<img src="images/member-2.png">		
+	</div>
+	<p>Jackson Aston </p>	
+</div>
+
+<div class="online-list">
+	<div class="online">
+		<img src="images/member-3.png">	
+	</div>
+	<p>Samona Rose</p>
+	
+</div>
+
+
+
+
+
+<a href="#">jump to top</a></p>
+<script>
+	// The class name is .settings-menu
+	var settingsMenu = document.querySelector(".settings-menu");
+	var darkBtn = document.getElementById("dark-btn");
+
+	// Function to toggle the settings menu height
+	function settingsMenuToggle() {
+		if (settingsMenu) {
+			settingsMenu.classList.toggle("settings-menu-height");
+		}
+	}
+
+	// Toggle dark button state on click
+	if (darkBtn) {
+		darkBtn.onclick = function () {
+			darkBtn.classList.toggle("dark-btn-on");
+			// Optionally, you can call settingsMenuToggle() here if you want to toggle the menu when dark mode is toggled
+			// settingsMenuToggle();
+		};
+	}
+</script>
+</body>
+</html>
